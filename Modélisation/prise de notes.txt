@@ -1,0 +1,35 @@
+- page principale :
+
+Choix d'un theme : (exemple : Algorithmique)
+
+Choix d'une activité : (exemple : calcul du plus court chemin)
+
+- possibilité d'ajouter de nouvelles activités
+
+Ajout de profil : Main et Spectateur
+
+- Main pour pouvoir ajouter des themes et des activités
+- Spectateur pour simuler les algos lors des forums et journée portes ouvertes
+
+Theme :
+- Algorithmique
+- 
+
+Activité :
+- Ackermann
+- SimulationAFD
+- SimulationAFN
+- Parcours en largeur d'un graphe
+- Parcours en profondeur d'un graphe
+- Algo de Kruskal
+- Algo de Prim
+- Algo de Bellman-Ford
+- Algo de Dijkstra
+
+Algo :
+Minfo
+Info401
+info501
+Info602
+
+Faire une image du graphe de la ville de Reims pour voir le rendu dans l'appli

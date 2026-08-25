@@ -1,0 +1,135 @@
+Simulation en 2 parties:
+
+- 1 partie autonome où l'on explique le but de l'algorithme, le fonctionnement de 
+l'algorithme et des étapes clés à travers un exemple simple
+- 1 partie intéractive où l'on va utiliser l'algoithme à travers une activité où
+l'utilisateur va utiliser ce qu'il a retenu juste avant pour réaliser l'activité
+
+KRUSKAL:
+
+Version interactive:
+
+Crée une ligne routière de la ville de Reims reliant différents points clés de la ville en un minimum de temps
+
+Imaginez un scénario où toutes les routes de Reims ont disparues et on doit reconstruire
+un réseau routier de la ville en prenant les chemins les plus rapides pour recouvrir
+tous les points clés de la ville.
+
+
+Version autonome:
+
+Etape 1:
+Explication de l'algo: Déterminer un arbre du graphe recouvrant tout ses sommets
+ayant le poids minimum possible
+
+Etape 2:
+- Représentation d'un graphe
+- Explication de ce qu'est un graphe avec :
+- arêtes
+- sommets
+- listes d'adjacences
+- matrices d'adjacences
+- graphe pondéré non orienté
+
+Etape 3:
+- Liste des arêtes
+Lister les arêtes puis trie des arêtes par ordre croissant selon le poids des
+arêtes
+
+Etape 4:
+- Tableau représentant l'indice de chaque sommet
+Initialise un indice propre à chaque sommet pour dire qu'il appartiennent au même
+ensemble, l'indice représentant l'ensemble dans lequel un sommet appartient
+Au début, chaque sommet appartient à son propre ensemble
+
+Etape 5: (Peut être représenté par n étapes correspondant au n boucles)
+- Représentation du graphe de base sans arête
+On prend la première arête selon le trie précédent et on vérifie si les deux 
+sommets aux extremités de l'arête appartiennent au même ensemble ; si ce n'est pas
+le cas, on ajoute cet arête à un graphe identique au graphe de base mais sans arête
+et les deux sommets appartiennent maintenant au même sommet ; si c'est le cas, on
+fait rien et on refait cette boucle jusqu'a ce que chaque sommet appartienne au même
+ensemble
+
+Etape 6:
+- Représentation du graphe avec l'arbre couvrant de poids minimal et du poids de cette 
+arbre avec le calcul
+
+
+DIJKSTRA:
+
+Version Interactive:
+
+carte de Reims : a partir de la gare et trouver les chemins les plus courts pour arriver divers point clés de la ville comme la cathédrale, l'UFR SEN, le stade Auguste Delaune
+
+Points clés de Reims:
+- Cathédrale Notre-Dame de Reims
+- Basilique Saint-Rémi
+- Stade Auguste Delaune
+- Musée de la Reddition du 7 mai 1945
+- Place d'Erlon
+- Centre Ville
+- Planétarium de Reims
+- UFR SEN
+- Parc de Champagne
+- Hôpital Robert Debré
+- Gare de Reims
+
+
+
+Carte de Reims représenté par différents points représentant les différents points clés de la ville
+
+Présentez l'objectif de l'activité de rechercher le chemin le plus court entre la gare et les points clés de la ville
+Enoncer les différents points clés de la ville et les présenter rapidement
+
+
+
+
+
+
+
+Version Autonome:
+
+Etape 1:
+- Explication de l'algo: Recherche du plus court chemin vers tous les sommets du
+graphe à partir d'un sommet du graphe choisi à l'avance
+
+Etape 2:
+- Représentation d'un graphe
+- Explication de ce qu'est un graphe avec :
+- arêtes
+- sommets
+- listes d'adjacences
+- matrices d'adjacences
+- graphe pondéré orienté
+
+Etape 3:
+- Choix du sommet de départ
+- Représentation du graphe
+
+Etape 4:
+- Représentation de la distance et du père de chaque sommet
+Initialisation, chaque sommet a une distance égale à l'infini et un pére équivaut à null,
+sauf le sommet de départ qui a une distance égale à 0.
+La distance d'un sommet correspond à la distance entre le sommet et le sommet de départ
+Le père d'un sommet correspond au prochain sommet entre le sommet et le sommet de départ
+
+Etape 5:
+- Représentation de la file de priorités
+Initialisation d'une file de priorités avec les sommets du graphe en fonction de leur
+distance.
+
+Etape 6: (Peut être représenté par n étapes correspondant au n boucles)
+- Représetation de la distance et du père de chaque sommet évoluant au fur et à mesure
+On extrait le sommet minimum de la file de priorités et on relache tous les arêtes qui
+ont comme sommet d'origine le sommet extrait
+Relacher consiste à vérifier si la distance du sommet d'extremité est plus grande
+que l'addition de la distance du sommet d'origine et la distance de l'arête ; si c'est 
+la cas l'addition devient la distance du sommet d'extremité et son père devient le sommet
+d'origine
+On refait cela jusqu'a ce que la file de priorités soit vide
+
+Etape 7:
+- Représentation du graphe avec les distances des sommets et uniquement les arêtes entre
+les sommets et leur père
+

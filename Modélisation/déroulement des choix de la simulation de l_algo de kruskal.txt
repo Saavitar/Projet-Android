@@ -1,0 +1,35 @@
+Refaire le réseau routier de la ville le plus rapide prenant le moins de temps possible 
+pour relier les différents endroits de la ville c'est bien mais comment peut-on faire. 
+Il faudrait commencer par s'organiser et se faciliter le travail pour ne pas y passer 
+des heures.
+Que peut-on faire pour nous faciliter la tache de recréer le réseau routier ?
+
+- Trier les routes par ordre décroissant
+- On prend le chemin le plus court qui part de chaque différent endroit
+- Trier les routes par ordre croissant
+- Il n'y a pas de solution miracle pour nous faciliter la tache à venir
+
+
+Tri des aretes par ordre croissant.
+
+Que fait-on des routes qu'on vient de trier :
+
+- On les retrie dans l'ordre décroissant le choix précédent était faux /!\
+- On prend les routes dans l'ordre croissant pour construire notre réseau routier
+- On prend toutes les routes, on va pas faire le travail du maire quand même
+- On prend les dix premieres routes pour relier tous les endroits comme il n'y a que 11 /!\
+
+Si /!\ laisse tourner sans dire si la réponse est bonne ou non.
+
+Prend les routes dans l'ordre croissant
+
+A chaque choix de route :
+
+- Oui on intègre la route à notre réseau routier
+- Non on n'intègre pas la route à notre réseau routier
+
+Au premier refus de route car cycle on explique pourquoi et aussi quelle était la bonne réponse
+à la question de ce qu'on fait des routes triés.
+- L'endroit A et B sont déjà reliés par l'intermédiaire d'autres routes donc la route choisi
+n'a pas d'intérêt d'être intégré à notre réseau routier donc on doit bien prendre les routes
+dans l'ordre croissant comme étant trié.

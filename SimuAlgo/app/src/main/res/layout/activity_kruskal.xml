@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:ignore="contentDescription">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".controller.KruskalActivity"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/dessink"
+            android:layout_width="match_parent"
+            android:layout_height="1100dp">
+
+            <ImageView
+                android:id="@+id/sommet_1k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="280dp"
+                android:layout_toEndOf="@+id/sommet_2k"
+                android:src="@drawable/basilique" />
+
+            <ImageView
+                android:id="@+id/sommet_2k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/sommet_10k"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/cathedrale" />
+
+            <ImageView
+                android:id="@+id/sommet_3k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="239dp"
+                android:layout_marginTop="175dp"
+                android:src="@drawable/gare" />
+
+            <ImageView
+                android:id="@+id/sommet_4k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_alignStart="@+id/sommet_3k"
+                android:layout_marginBottom="49dp"
+                android:src="@drawable/hopital" />
+
+            <ImageView
+                android:id="@+id/sommet_5k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="287dp"
+                android:src="@drawable/hotel_ville" />
+
+            <ImageView
+                android:id="@+id/sommet_6k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="449dp"
+                android:layout_marginTop="34dp"
+                android:src="@drawable/musee_reddition" />
+
+            <ImageView
+                android:id="@+id/sommet_7k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginBottom="130dp"
+                android:layout_marginEnd="372dp"
+                android:src="@drawable/parc_champagne" />
+
+            <ImageView
+                android:id="@+id/sommet_8k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="413dp"
+                android:layout_marginTop="395dp"
+                android:src="@drawable/place_erlon" />
+
+            <ImageView
+                android:id="@+id/sommet_9k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="253dp"
+                android:layout_marginEnd="-239dp"
+                android:layout_toStartOf="@+id/sommet_3k"
+                android:src="@drawable/planetarium" />
+
+            <ImageView
+                android:id="@+id/sommet_10k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/sommet_11k"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="334dp"
+                android:src="@drawable/stade" />
+
+            <ImageView
+                android:id="@+id/sommet_11k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginBottom="288dp"
+                android:layout_marginEnd="99dp"
+                android:src="@drawable/ufr_sen" />
+
+            <TextView
+                android:id="@+id/arete_1k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="356dp"
+                android:layout_marginTop="101dp"
+                android:text="@string/arete_1"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_2k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignEnd="@+id/sommet_8k"
+                android:layout_alignTop="@+id/sommet_3k"
+                android:text="@string/arete_2"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_3k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignTop="@+id/sommet_3k"
+                android:layout_marginStart="638dp"
+                android:text="@string/arete_3"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_4k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="530dp"
+                android:layout_marginTop="333dp"
+                android:text="@string/arete_4"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_5k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/sommet_5k"
+                android:layout_alignStart="@+id/sommet_8k"
+                android:layout_marginBottom="-287dp"
+                android:text="@string/arete_5"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_6k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignEnd="@+id/arete_13k"
+                android:layout_below="@+id/sommet_8k"
+                android:text="@string/arete_6"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_7k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toEndOf="@+id/sommet_3k"
+                android:text="@string/arete_7"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_8k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_marginTop="419dp"
+                android:layout_toStartOf="@+id/sommet_1k"
+                android:text="@string/arete_8"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_9k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignEnd="@+id/sommet_7k"
+                android:layout_alignParentTop="true"
+                android:layout_marginTop="473dp"
+                android:text="@string/arete_9"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_10k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="435dp"
+                android:layout_toEndOf="@+id/sommet_5k"
+                android:text="@string/arete_10"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_11k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/sommet_1k"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="438dp"
+                android:text="@string/arete_11"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_12k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_below="@+id/sommet_10k"
+                android:layout_marginStart="604dp"
+                android:text="@string/arete_12"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_13k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentStart="true"
+                android:layout_marginBottom="171dp"
+                android:layout_marginStart="195dp"
+                android:text="@string/arete_13"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_14k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignEnd="@+id/sommet_10k"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="198dp"
+                android:text="@string/arete_14"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_15k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/sommet_7k"
+                android:layout_alignEnd="@+id/sommet_1k"
+                android:text="@string/arete_15"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_16k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/sommet_7k"
+                android:layout_marginTop="-130dp"
+                android:layout_toStartOf="@+id/sommet_5k"
+                android:text="@string/arete_16"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/arete_17k"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignTop="@+id/sommet_7k"
+                android:layout_marginEnd="260dp"
+                android:text="@string/arete_17"
+                android:textSize="30sp" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="32dp">
+
+            <Button
+                android:id="@+id/suivant"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentEnd="true"
+                android:background="@color/purple_200"
+                android:padding="8dp"
+                android:text="@string/suivant"
+                android:textSize="30sp" />
+
+
+            <TextView
+                android:id="@+id/description_kruskal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/explication_activite_kruskal"
+                android:textSize="45sp" />
+
+            <TextView
+                android:id="@+id/text1k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/description_kruskal"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text2k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text1k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text3k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text2k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text4k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text3k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text5k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text4k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text6k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text5k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text7k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text6k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text8k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text7k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text9k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text8k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text10k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text9k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text11k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text10k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text12k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text11k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text13k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text12k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text14k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text13k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text15k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text14k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text16k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text15k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text17k"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text16k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text17k"
+                android:textColor="@color/black"
+                android:textSize="40sp" />
+
+            <Button
+                android:id="@+id/fin_arbre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:background="@color/purple_200"
+                android:padding="8dp"
+                android:text="@string/fin_construction_arbre"
+                android:textSize="30sp" />
+
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>

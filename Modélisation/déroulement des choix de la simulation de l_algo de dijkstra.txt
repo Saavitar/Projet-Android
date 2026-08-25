@@ -1,0 +1,50 @@
+Explication: La ville de Reims a décidé de mettre en place des lignes directes entre différents points clés de la ville
+(cf. le graphe juste au-dessus). Nous voudrions savoir avec les lignes directes quelles serait les trajets les plus rapides
+pour aller aux différents points clés de la ville pour quelqu'un qui arriverait en ville en arrivant à la Gare Centre.
+
+Que proposez-vous pour résoudre ce problème ?
+
+- On prend uniquement le chemin les plus court qui part de chaque point clé.
+- Calculons les chemins les plus courts entre la gare centre et tous les autres points clés.
+- Trier les routes par ordre croissant pour en garder que la première moitié.
+- Créer un téléporteur comme ca on peut aller n'importe où à la vitesse de l'éclair.
+
+On va devoir calculer le chemin le plus court en la gare centre et tous les autres points clés de la ville.
+Pour cela, on va indiquer la distance entre la gare centre et un point clé au-dessus du point clé comme vous pouvez
+le voir sur le graphe juste au-dessus. La gare centre a une distance de 0 étant donné que la distance entre la gare
+centre et la gare centre est de 0 (incroyable).
+Pour les autres points clés, que donne-t-on comme distance de base :
+
+- Une distance très grande.
+- La distance la plus grande parmi les lignes qui arrivent au point clé.
+- Une distance de 0.
+- On ne met pas de distance pour l'instant.
+
+Chaque point clé a donc une distance de l'infini (l'infini c'est très grand). Le but sera donc de réduire la distance
+le plus possible pour avoir le chemin le plus court entre la gare centre et les différents points clés de la ville.
+On va donc devoir décider quelle ligne directe prendre pour avoir les chemins les plus courts.
+Comment décider par quoi commencer ?
+
+- On choisit le point clé qui a la plus petite distance par rapport au point de départ qu'est la gare centre.
+- On choisit le point clé qui a la plus petite distance parmi les points clés qui n'ont pas été choisi.
+- On choisit la ligne directe la plus courte peu importe d'où elle part.
+- On choisit un point d'arrivé à la fois et on calcule le chemin le plus court pour y arriver.
+
+Ok, Commencons par la gare centre. Nous avons deux lignes directes qui parte de ce point :
+
+- Gare Centre - Hôtel de Ville
+- Gare Centre - Planétarium
+
+Comment décider quelles lignes directes conserver et prendre pour avoir les chemins les plus courts ?
+
+- Si la distance de la ligne directe est plus petite que la distance du point d'arrivé, alors la ligne directe est
+choisi pour l'élaboration du chemin le plus court.
+- Si la distance de la ligne directe est plus grande que la distance du point d'arrivé, alors la ligne directe est
+choisi pour l'élaboration du chemin le plus court.
+- Si la distance du point d'arrivé est plus grande que la distance du point de départ et la distance de la ligne
+directe, alors la ligne directe est choisi pour l'élaboration du chemin le plus court.
+- Si la distance du point d'arrivé est plus petite que la distance du point de départ et la distance de la ligne
+directe, alors la ligne directe est choisi pour l'élaboration du chemin le plus court.
+
+Ils ont tous les deux une distance infini. La distance du point de départ est de 0. La ligne directe qui part de gare centre pour arriver à l'hôtel de ville
+a une distance de 4.

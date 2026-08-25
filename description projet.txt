@@ -1,0 +1,20 @@
+La ville de Reims a décidé de mettre en place des lignes directes entre différents points clés de la ville (cf. le graphe juste au-dessus).
+Nous voudrions avec ces lignes directes quelles serait les trajets les plus rapides entre les différents points clés.
+
+- clic sur suivant
+
+Commençons par choisir le point de départ et le point d'arrivée pour lequel nous voudrions savoir le trajet le plus court.
+- Choix du point de départ
+- clic sur suivant
+- point de départ affiché en bas
+- Choix du point d'arrivée
+- clic sur suivant
+- point d'arrivée affiché en bas
+- clic sur suivant
+explication du fonctionnement de l'algo
+...
+- clic sur suivant
+
+- choix du sommet
+- affichage des lignes directes partant du point clé
+- modification des distances des sommets concernés
